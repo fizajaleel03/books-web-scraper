@@ -1,154 +1,78 @@
-\# Books Web Scraper
+# Books Web Scraper
 
+## Overview
 
+This project is a Python web scraper that extracts book titles and prices from the **Books to Scrape** website. The scraped data is exported to an Excel file for further analysis.
 
-\## Overview
+## Features
 
-This project is a Python web scraper that extracts book information from the "Books to Scrape" website. The scraped data is exported to an Excel file for further analysis.
+- Scrapes book titles and prices.
+- Handles HTTP request errors using `try-except`.
+- Parses HTML using BeautifulSoup.
+- Exports the scraped data to an Excel file using Pandas.
 
+## Technologies Used
 
+- Python
+- Requests
+- BeautifulSoup4
+- Pandas
+- OpenPyXL
 
-\## Features
+## Project Structure
 
-\- Scrapes book titles, prices.
-
-\- Handles HTTP request errors using `try-except`.
-
-\- Parses HTML using BeautifulSoup.
-
-\- Exports the scraped data to an Excel file using Pandas.
-
-
-
-\## Technologies Used
-
-\- Python
-
-\- Requests
-
-\- BeautifulSoup4
-
-\- Pandas
-
-\- OpenPyXL
-
-
-
-\## Project Structure
-
-
-
-```
-
-Books\_Web\_Scraper/
-
-│── Books\_Scraper.py
-
-│── Books\_Scraping.xlsx
-
+```text
+Books_Web_Scraper/
+│── Books_Scraper.py
+│── Books_Scraping.xlsx
 │── README.md
-
 │── requirements.txt
-
 │── .gitignore
-
 └── Screenshots/
-
-&#x20;   └── output.png
-
+    └── output.png
 ```
 
+## Installation
 
-
-\## Installation
-
-
-
-1\. Clone the repository
-
-
+### 1. Clone the repository
 
 ```bash
-
 git clone https://github.com/fizajaleel03/books-web-scraper.git
-
 ```
 
-
-
-2\. Navigate to the project
-
-
+### 2. Navigate to the project folder
 
 ```bash
-
 cd books-web-scraper
-
 ```
 
-
-
-3\. Install dependencies
-
-
+### 3. Install the required libraries
 
 ```bash
-
 pip install -r requirements.txt
-
 ```
 
-
-
-4\. Run the scraper
-
-
+### 4. Run the scraper
 
 ```bash
-
-python Books\_Scraper.py
-
+python Books_Scraper.py
 ```
 
+## Output
 
+The scraper generates an Excel file named:
 
-\## Output
+`Books_Scraping.xlsx`
 
+containing the following columns:
 
+- Book Title
+- Price
 
-The scraper generates:
+## Screenshot
 
+![Sample Output](Screenshots/output.png)
 
+## Author
 
-```
-
-Books\_Scraping.xlsx
-
-```
-
-
-
-containing:
-
-
-
-\- Book Title
-
-\- Price
-
-
-
-\## Screenshot
-
-
-
-!\[Sample Output](Screenshots/output.png)
-
-
-
-\## Author
-
-
-
-Fiza Jaleel
-
+**Fiza Jaleel**
